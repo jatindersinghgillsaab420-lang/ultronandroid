@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ULTRON</string>
+    <string name="ultron_fgs_channel_name">ULTRON Background Stability</string>
+    <string name="ultron_fgs_channel_desc">Keeps active ULTRON tasks, offline model downloads, and foreground voice sessions stable on Android 16.</string>
+</resources>
